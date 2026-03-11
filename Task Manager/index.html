@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Gestionnaire de tâches</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Gestionnaire de tâches</h1>
+
+<div class="formulaire">
+
+<input type="text" id="taskInput" placeholder="Nouvelle tâche">
+
+<select id="priority">
+<option value="haute">Haute</option>
+<option value="moyenne">Moyenne</option>
+<option value="basse">Basse</option>
+</select>
+
+<button id="addTask">Ajouter</button>
+
+</div>
+
+<ul id="taskList"></ul>
+
+<h1>Kanban Board</h1>
+
+<input id="newTask" placeholder="Nouvelle tâche">
+<button onclick="add()">Ajouter</button>
+
+<div class="board">
+
+<div class="column" id="todo">
+<h2>A faire</h2>
+</div>
+
+<div class="column" id="doing">
+<h2>En cours</h2>
+</div>
+
+<div class="column" id="done">
+<h2>Terminé</h2>
+</div>
+
+<div class="search-container">
+    
+<input type="text" id="search" placeholder="Rechercher" autocomplete="off" name="search-field">
+
+<ul id="suggestions"></ul>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
